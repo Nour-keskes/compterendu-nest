@@ -1,13 +1,12 @@
-import { IsDateString, IsInt } from 'class-validator';
+import { ApiProperty } from '@nestjs/swagger';
 
 export class CreateCourDto {
-
-  @IsDateString()
+  @ApiProperty({ example: '2026-11-30', description: "Date de l'inscription" })
   date: string;
 
-  @IsInt()
+  @ApiProperty({ example: 1, description: "Identifiant de l'étudiant" })
   etudiantId: number;
 
-  @IsInt()
+  @ApiProperty({ example: 1, description: 'Identifiant du cours' })
   coursId: number;
 }

@@ -1,8 +1,6 @@
-import { IsNotEmpty, IsString } from 'class-validator';
+import { ApiProperty } from '@nestjs/swagger';
 
 export class CreateCoursDto {
-
-  @IsString()
-  @IsNotEmpty()
+  @ApiProperty({ example: 'NestJS', description: 'Nom du cours' })
   nom: string;
 }
